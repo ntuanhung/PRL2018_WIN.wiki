@@ -32,4 +32,4 @@ For example, the evaluate model contains these following files:
 python win5_subimage_classification.py --training False --model_name <model_filename> --global_step_eval 100 --num_writers 10 --num_training_patterns 100 --agg_mode average --n_tuple 10
 ```
 
-For details of all arguments, please look at this [page]()
+For details of all arguments, please look at this [page](https://github.com/ntuanhung/PRL2018_WIN/wiki/Arguments)
